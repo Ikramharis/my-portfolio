@@ -81,12 +81,14 @@ export default function Portfolio() {
         html { scroll-behavior: smooth; }
 
         body {
-          background: var(--bg);
-          color: var(--fg);
-          font-family: 'DM Sans', sans-serif;
-          overflow-x: hidden;
-          cursor: none;
-        }
+        background: var(--bg);
+        color: var(--fg);
+        font-family: 'DM Sans', sans-serif;
+        overflow-x: hidden;
+        cursor: none;
+        max-width: 100vw;
+        word-wrap: break-word;
+}
 
         .cursor {
           position: fixed;
@@ -326,6 +328,7 @@ export default function Portfolio() {
           line-height: 1.8;
           opacity: 0.7;
           margin-bottom: 20px;
+          overflow-wrap: break-word;
         }
 
         .about-stats {
